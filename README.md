@@ -201,7 +201,7 @@ Gained practical exposure to electrical power-distribution operations, maintenan
 </p>
 
 ---
-
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=dr3alCAT&theme=0)](https://git-wrapped.com/profiles/dr3alCAT)
 ## Connect
 
 <p align="center">
