@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Abodunrin Charles Toluwanimi: embedded systems, signals, control and mathematics"/>
+  <img src="header.svg" width="100%" alt="Abodunrin Charles Toluwanimi: embedded systems, signals, control and mathematics"/>
 </p>
  
 <p align="center">
