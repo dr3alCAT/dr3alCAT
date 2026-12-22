@@ -13,7 +13,8 @@ I'm a 400 level Electronic and Electrical Engineering student at OAU, Ile-Ife (c
 ## Publication
  
 > **State-Adaptive Autonomous Drone Systems for Energy Infrastructure Inspection**<br/>
-> G. I. Akanbi, C. Abodunrin, et al. · SPE Nigeria Annual International Conference and Exhibition, Lagos, August 2026<br/>
+> G. I. Akanbi, O. Kolade, S. Akande, *et al.*, with **C. Abodunrin** · SPE-235102-MS · SPE Nigeria Annual International Conference and Exhibition, Lagos, August 2026<br/>
+> A conceptual framework for state-adaptive UAV autonomy in energy infrastructure inspection.<br/>
 > [![DOI](https://img.shields.io/badge/DOI-10.2118%2F235102--MS-00d4ff?style=flat-square)](https://doi.org/10.2118/235102-MS)
  
 ## Now
@@ -78,6 +79,7 @@ A hand-tracked string figure in the browser, with neon glow and particle effects
 ## Mathematics & Research
  
 - **Identifiability and Computational Recoverability of Black-Box Systems: A Formal Meta-Theory** (manuscript, May 2026)
+- [**Low-weight Chen iterated-integral relation model**](https://github.com/dr3alCAT/target-determinacy-chen-iterated-integrals): exact symbolic relation systems at weights 1 to 3
 - LaTeX write-ups on elliptic integrals, the AGM, special functions and Euler sums
  
 ## Industrial Experience
